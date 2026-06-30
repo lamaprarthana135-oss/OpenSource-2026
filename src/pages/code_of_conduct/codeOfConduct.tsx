@@ -13,7 +13,7 @@ const CodeOfConduct = () => {
 
             <p>Our executive team represents a diverse range of perspectives and ideas. We value open dialogue and recognize that meaningful solutions often emerge from multiple viewpoints. While we welcome robust discussions and different opinions, we draw a clear line at personal aggression. Disagreements are natural, but they should never devolve into harmful interactions that compromise our community's integrity.</p>
 
-            <p>Our primary commitment is creating a productive and respectful enviroment for all members. This code is not a restrictive rulebook, but a supportive guide designed to enhance our collective experience and foster a positive community culture.</p>
+            <p>Our primary commitment is creating a productive and respectful environment for all members. This code is not a restrictive rulebook, but a supportive guide designed to enhance our collective experience and foster a positive community culture.</p>
 
             <p>These principles apply equally to everyone involved: executives, advisors, general members, mentors, and event participants. We believe many issues can be resolved through friendly, direct communication, whether online or in person.</p>
 
