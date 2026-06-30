@@ -11,7 +11,7 @@ export default function Footer() {
             </a>
           </li>
           <li>
-            <a href="#">
+            <a href="https://www.github.com/pdscorg">
               <i className="fab fa-github"></i>
             </a>
           </li>
